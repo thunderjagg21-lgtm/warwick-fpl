@@ -2,7 +2,7 @@
 
 
 
-Season: 2026-27. Feed status: ok. Attempt: 2026-12-27T06:06:43.738049+00:00.
+Season: 2026-27. Feed status: ok. Attempt: 2026-12-27T13:42:42.737133+00:00.
 
 Check status.json errors and each source timestamp before treating data as fresh. Scores may be provisional.
 
